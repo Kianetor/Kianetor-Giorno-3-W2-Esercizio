@@ -7,16 +7,16 @@ REGOLE
 */
 
 const starWarsCharacters = [
-  { name: "Luke Skywalker", height: "172", mass: "77",  hair_color: "blond",        skin_color: "fair",        eye_color: "blue",      birth_year: "19BBY",   gender: "male" },
-  { name: "C-3PO",          height: "167", mass: "75",  hair_color: "n/a",          skin_color: "gold",        eye_color: "yellow",    birth_year: "112BBY",  gender: "n/a" },
-  { name: "R2-D2",          height: "96",  mass: "32",  hair_color: "n/a",          skin_color: "white, blue", eye_color: "red",       birth_year: "33BBY",   gender: "n/a" },
-  { name: "Darth Vader",    height: "202", mass: "136", hair_color: "none",         skin_color: "white",       eye_color: "yellow",    birth_year: "41.9BBY", gender: "male" },
-  { name: "Leia Organa",    height: "150", mass: "49",  hair_color: "brown",        skin_color: "light",       eye_color: "brown",     birth_year: "19BBY",   gender: "female" },
-  { name: "Owen Lars",      height: "178", mass: "120", hair_color: "brown, grey",  skin_color: "light",       eye_color: "blue",      birth_year: "52BBY",   gender: "male" },
-  { name: "Beru Lars",      height: "165", mass: "75",  hair_color: "brown",        skin_color: "light",       eye_color: "blue",      birth_year: "47BBY",   gender: "female" },
-  { name: "R5-D4",          height: "97",  mass: "32",  hair_color: "n/a",          skin_color: "white, red",  eye_color: "red",       birth_year: "unknown", gender: "n/a" },
-  { name: "Biggs Darklighter", height: "183", mass: "84", hair_color: "black",      skin_color: "light",       eye_color: "brown",     birth_year: "24BBY",   gender: "male" },
-  { name: "Obi-Wan Kenobi", height: "182", mass: "77",  hair_color: "auburn, white", skin_color: "fair",       eye_color: "blue-gray", birth_year: "57BBY",   gender: "male" }
+   { name: "Luke Skywalker", height: "172", mass: "77", hair_color: "blond", skin_color: "fair", eye_color: "blue", birth_year: "19BBY", gender: "male" },
+   { name: "C-3PO", height: "167", mass: "75", hair_color: "n/a", skin_color: "gold", eye_color: "yellow", birth_year: "112BBY", gender: "n/a" },
+   { name: "R2-D2", height: "96", mass: "32", hair_color: "n/a", skin_color: "white, blue", eye_color: "red", birth_year: "33BBY", gender: "n/a" },
+   { name: "Darth Vader", height: "202", mass: "136", hair_color: "none", skin_color: "white", eye_color: "yellow", birth_year: "41.9BBY", gender: "male" },
+   { name: "Leia Organa", height: "150", mass: "49", hair_color: "brown", skin_color: "light", eye_color: "brown", birth_year: "19BBY", gender: "female" },
+   { name: "Owen Lars", height: "178", mass: "120", hair_color: "brown, grey", skin_color: "light", eye_color: "blue", birth_year: "52BBY", gender: "male" },
+   { name: "Beru Lars", height: "165", mass: "75", hair_color: "brown", skin_color: "light", eye_color: "blue", birth_year: "47BBY", gender: "female" },
+   { name: "R5-D4", height: "97", mass: "32", hair_color: "n/a", skin_color: "white, red", eye_color: "red", birth_year: "unknown", gender: "n/a" },
+   { name: "Biggs Darklighter", height: "183", mass: "84", hair_color: "black", skin_color: "light", eye_color: "brown", birth_year: "24BBY", gender: "male" },
+   { name: "Obi-Wan Kenobi", height: "182", mass: "77", hair_color: "auburn, white", skin_color: "fair", eye_color: "blue-gray", birth_year: "57BBY", gender: "male" }
 ];
 
 
@@ -28,7 +28,7 @@ const starWarsCharacters = [
 /* SCRIVI QUI LA TUA RISPOSTA */
 const nomi = [];
 for (let i = 0; i < starWarsCharacters.length; i++) {
-  nomi.push(starWarsCharacters[i].name);
+   nomi.push(starWarsCharacters[i].name);
 }
 console.log(nomi);
 
@@ -42,13 +42,13 @@ console.log(nomi);
 /* SCRIVI QUI LA TUA RISPOSTA */
 const personaggiFemminili = [];
 for (let i = 0; i < starWarsCharacters.length; i++) {
-  if (starWarsCharacters[i].gender === "female") {
-    personaggiFemminili.push({
-      name: starWarsCharacters[i].name,
-      hair_color: starWarsCharacters[i].hair_color,
-      eye_color: starWarsCharacters[i].eye_color
-    });
-  }
+   if (starWarsCharacters[i].gender === "female") {
+      personaggiFemminili.push({
+         name: starWarsCharacters[i].name,
+         hair_color: starWarsCharacters[i].hair_color,
+         eye_color: starWarsCharacters[i].eye_color
+      });
+   }
 }
 console.log(personaggiFemminili);
 
@@ -60,11 +60,11 @@ console.log(personaggiFemminili);
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 const perColoreOcchi = {
-  blue: [],
-  yellow: [],
-  brown: [],
-  red: [],
-  'blue-gray': []
+   blue: [],
+   yellow: [],
+   brown: [],
+   red: [],
+   'blue-gray': []
 };
 
 /* ESERCIZIO 4 — Raggruppa per colore degli occhi
@@ -75,26 +75,27 @@ const perColoreOcchi = {
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 for (let i = 0; i < starWarsCharacters.length; i++) {
-  const character = starWarsCharacters[i];
-  switch (character.eye_color) {
-    case 'blue':
-      perColoreOcchi.blue.push(character);
-      break;
-    case 'yellow':
-      perColoreOcchi.yellow.push(character);
-      break;
-    case 'brown':
-      perColoreOcchi.brown.push(character);
-      break;
-    case 'red':
-      perColoreOcchi.red.push(character);
-      break;
-    case 'blue-gray':
-      perColoreOcchi['blue-gray'].push(character);
-      break;
-  }
-  console.log(perColoreOcchi);
+   const character = starWarsCharacters[i];
+   switch (character.eye_color) {
+      case 'blue':
+         perColoreOcchi.blue.push(character);
+         break;
+      case 'yellow':
+         perColoreOcchi.yellow.push(character);
+         break;
+      case 'brown':
+         perColoreOcchi.brown.push(character);
+         break;
+      case 'red':
+         perColoreOcchi.red.push(character);
+         break;
+      case 'blue-gray':
+         perColoreOcchi['blue-gray'].push(character);
+         break;
+   }
 }
+console.log(perColoreOcchi);
+
 
 
 /* ESERCIZIO 5 — Massa totale dell'equipaggio (while)
@@ -107,8 +108,8 @@ for (let i = 0; i < starWarsCharacters.length; i++) {
 let i = 0;
 let massaTotale = 0;
 while (i < starWarsCharacters.length) {
-  massaTotale += Number(starWarsCharacters[i].mass);
-  i++;
+   massaTotale += Number(starWarsCharacters[i].mass);
+   i++;
 }
 console.log("Massa totale:", massaTotale);
 
@@ -124,15 +125,15 @@ console.log("Massa totale:", massaTotale);
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 if (massaTotale < 500) {
-  console.log("Carico leggero");
+   console.log("Carico leggero");
 } else if (massaTotale < 700) {
-  console.log("Carico medio");
+   console.log("Carico medio");
 } else if (massaTotale < 900) {
-  console.log("Attenzione: oltre 700");
+   console.log("Attenzione: oltre 700");
 } else if (massaTotale < 1000) {
-  console.log("Carico critico");
+   console.log("Carico critico");
 } else {
-  console.log("PERICOLO: sovraccarico");
+   console.log("PERICOLO: sovraccarico");
 }
 
 
@@ -143,9 +144,9 @@ if (massaTotale < 500) {
 
 /* SCRIVI QUI LA TUA RISPOSTA */
 for (let i = 0; i < starWarsCharacters.length; i++) {
-  if (starWarsCharacters[i].gender === "n/a") {
-    starWarsCharacters[i].gender = "robot";
-  }
+   if (starWarsCharacters[i].gender === "n/a") {
+      starWarsCharacters[i].gender = "robot";
+   }
 }
 console.log(starWarsCharacters);
 
@@ -160,14 +161,14 @@ console.log(starWarsCharacters);
 let piuAlto = starWarsCharacters[0];
 let piuBasso = starWarsCharacters[0];
 for (let i = 1; i < starWarsCharacters.length; i++) {
-  const altezzaCorrente = Number(starWarsCharacters[i].height);
-  
-  if (altezzaCorrente > Number(piuAlto.height)) {
-    piuAlto = starWarsCharacters[i];
-  }
-  if (altezzaCorrente < Number(piuBasso.height)) {
-    piuBasso = starWarsCharacters[i];
-  }
+   const altezzaCorrente = Number(starWarsCharacters[i].height);
+
+   if (altezzaCorrente > Number(piuAlto.height)) {
+      piuAlto = starWarsCharacters[i];
+   }
+   if (altezzaCorrente < Number(piuBasso.height)) {
+      piuBasso = starWarsCharacters[i];
+   }
 }
 console.log(`Più alto: ${piuAlto.name} (${piuAlto.height} cm)`);
 console.log(`Più basso: ${piuBasso.name} (${piuBasso.height} cm)`);
