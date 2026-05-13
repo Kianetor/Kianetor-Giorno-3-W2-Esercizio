@@ -180,6 +180,7 @@ console.log(`Più basso: ${piuBasso.name} (${piuBasso.height} cm)`);
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+console.log("Lunghezza prima:", nomi.length);
 
 
 /* ESERCIZIO 10 — Personaggio casuale
