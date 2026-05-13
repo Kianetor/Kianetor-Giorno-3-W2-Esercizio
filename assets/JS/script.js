@@ -157,6 +157,20 @@ console.log(starWarsCharacters);
 */
 
 /* SCRIVI QUI LA TUA RISPOSTA */
+let piuAlto = starWarsCharacters[0];
+let piuBasso = starWarsCharacters[0];
+for (let i = 1; i < starWarsCharacters.length; i++) {
+  const altezzaCorrente = Number(starWarsCharacters[i].height);
+  
+  if (altezzaCorrente > Number(piuAlto.height)) {
+    piuAlto = starWarsCharacters[i];
+  }
+  if (altezzaCorrente < Number(piuBasso.height)) {
+    piuBasso = starWarsCharacters[i];
+  }
+}
+console.log(`Più alto: ${piuAlto.name} (${piuAlto.height} cm)`);
+console.log(`Più basso: ${piuBasso.name} (${piuBasso.height} cm)`);
 
 
 /* ESERCIZIO 9 — Rimuovi i femminili dai nomi (cicli annidati)
